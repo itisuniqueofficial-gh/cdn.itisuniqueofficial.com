@@ -1,0 +1,12 @@
+---
+layout: page
+title: About
+description: Learn how this Jekyll CDN directory is organized and maintained.
+permalink: /pages/about/
+---
+<h2>About This CDN Directory</h2>
+<p>This website documents locally hosted CDN resources in a clean, searchable, and maintainable format. It is built with Jekyll so shared layouts, includes, and YAML data generate consistent pages without duplicated cards.</p>
+<h2>How CDN Mapping Works</h2>
+<p>Add files under <code>/cdn/{slug}/{version}/</code>, then add metadata to <code>_data/cdns.yml</code>. Set the <code>category</code> value to one of the slugs in <code>_data/categories.yml</code>, such as <code>css-frameworks</code> or <code>javascript-libraries</code>. Category pages automatically show matching entries during the Jekyll build.</p>
+<h2>Required CDN Fields</h2>
+<p>Each entry should include name, slug, category, version, description, local path, local URL, original source URL, files, usage snippet, license, fallback note, tags, icon, and status.</p>

@@ -1,0 +1,8 @@
+{% assign category = include.category %}
+{% assign count = site.data.cdns | where: 'category', category.slug | size %}
+<a class="category-card" href="{{ '/library/' | append: category.slug | append: '/' | relative_url }}">
+  <i class="{{ category.icon }}" aria-hidden="true"></i>
+  <h3>{{ category.name }}</h3>
+  <p>{{ category.description }}</p>
+  <span class="badge">{{ count }} assets</span>
+</a>

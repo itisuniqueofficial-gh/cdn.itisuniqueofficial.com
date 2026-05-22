@@ -1,0 +1,972 @@
+# Local CDN registry. Every public URL must use https://cdn.itisuniqueofficial.com + file path.
+# Never overwrite old versions; add a new version folder and a new registry entry.
+- name: jQuery
+  slug: jquery
+  category: javascript-libraries
+  type: js
+  version: 3.7.1
+  status: active
+  description: Fast, small, and feature-rich JavaScript library.
+  local_base: /cdn/jquery/3.7.1/
+  local_url: https://cdn.itisuniqueofficial.com/cdn/jquery/3.7.1/jquery.min.js
+  original_source: https://code.jquery.com/jquery-3.7.1.min.js
+  license: MIT
+  icon: fa-brands fa-js
+  tags: [javascript, dom, ajax]
+  added: 2026-05-22
+  popular: true
+  fallback_note: Load jQuery before plugins that depend on it.
+  files:
+    - path: /cdn/jquery/3.7.1/jquery.min.js
+      type: js
+      size: auto
+  usage:
+    html: '<script src="https://cdn.itisuniqueofficial.com/cdn/jquery/3.7.1/jquery.min.js"></script>'
+    js: '<script src="https://cdn.itisuniqueofficial.com/cdn/jquery/3.7.1/jquery.min.js"></script>'
+- name: Font Awesome
+  slug: fontawesome
+  category: icon-libraries
+  type: font
+  version: 6.5.2
+  status: active
+  description: Icon font toolkit with CSS and webfont files.
+  local_base: /cdn/fontawesome/6.5.2/
+  local_url: https://cdn.itisuniqueofficial.com/cdn/fontawesome/6.5.2/css/all.min.css
+  original_source: https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css
+  license: Font Awesome Free License
+  icon: fa-solid fa-icons
+  tags: [icons, font, webfont]
+  added: 2026-05-22
+  popular: true
+  fallback_note: Keep css and webfonts folders together because CSS references ../webfonts/.
+  files:
+    - { path: /cdn/fontawesome/6.5.2/css/all.min.css, type: css, size: auto }
+    - { path: /cdn/fontawesome/6.5.2/webfonts/fa-brands-400.woff2, type: font, size: auto }
+    - { path: /cdn/fontawesome/6.5.2/webfonts/fa-regular-400.woff2, type: font, size: auto }
+    - { path: /cdn/fontawesome/6.5.2/webfonts/fa-solid-900.woff2, type: font, size: auto }
+    - { path: /cdn/fontawesome/6.5.2/webfonts/fa-brands-400.ttf, type: font, size: auto }
+    - { path: /cdn/fontawesome/6.5.2/webfonts/fa-regular-400.ttf, type: font, size: auto }
+    - { path: /cdn/fontawesome/6.5.2/webfonts/fa-solid-900.ttf, type: font, size: auto }
+  usage:
+    html: '<link rel="stylesheet" href="https://cdn.itisuniqueofficial.com/cdn/fontawesome/6.5.2/css/all.min.css">'
+    css: '@import url("https://cdn.itisuniqueofficial.com/cdn/fontawesome/6.5.2/css/all.min.css");'
+- name: Bootstrap
+  slug: bootstrap
+  category: css-frameworks
+  type: ui
+  version: 5.3.3
+  status: active
+  description: Responsive CSS and JavaScript framework for mobile-first interfaces.
+  local_base: /cdn/bootstrap/5.3.3/
+  local_url: https://cdn.itisuniqueofficial.com/cdn/bootstrap/5.3.3/css/bootstrap.min.css
+  original_source: https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css
+  license: MIT
+  icon: fa-brands fa-bootstrap
+  tags: [css, framework, responsive]
+  added: 2026-05-22
+  popular: true
+  fallback_note: Keep Bootstrap CSS and bundle JS on the same version.
+  files:
+    - { path: /cdn/bootstrap/5.3.3/css/bootstrap.min.css, type: css, size: auto }
+    - { path: /cdn/bootstrap/5.3.3/js/bootstrap.bundle.min.js, type: js, size: auto }
+  usage:
+    html: '<link rel="stylesheet" href="https://cdn.itisuniqueofficial.com/cdn/bootstrap/5.3.3/css/bootstrap.min.css"><script src="https://cdn.itisuniqueofficial.com/cdn/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>'
+    css: '<link rel="stylesheet" href="https://cdn.itisuniqueofficial.com/cdn/bootstrap/5.3.3/css/bootstrap.min.css">'
+    js: '<script src="https://cdn.itisuniqueofficial.com/cdn/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>'
+- name: Tailwind CSS
+  slug: tailwind
+  category: css-frameworks
+  type: css
+  version: 3.4.17
+  status: experimental
+  description: Utility-first CSS framework mirrored as a local stylesheet entry.
+  local_base: /cdn/tailwind/3.4.17/
+  local_url: https://cdn.itisuniqueofficial.com/cdn/tailwind/3.4.17/tailwind.min.css
+  original_source: https://www.npmjs.com/package/tailwindcss/v/3.4.17
+  license: MIT
+  icon: fa-solid fa-wind
+  tags: [css, utility, framework]
+  added: 2026-05-22
+  popular: true
+  fallback_note: Tailwind production builds should be regenerated from project content so only used utilities are included.
+  files:
+    - { path: /cdn/tailwind/3.4.17/tailwind.min.css, type: css, size: auto }
+  usage:
+    html: '<link rel="stylesheet" href="https://cdn.itisuniqueofficial.com/cdn/tailwind/3.4.17/tailwind.min.css">'
+    css: '@import url("https://cdn.itisuniqueofficial.com/cdn/tailwind/3.4.17/tailwind.min.css");'
+- name: Alpine.js
+  slug: alpinejs
+  category: javascript-libraries
+  type: js
+  version: 3.14.8
+  status: active
+  description: Lightweight declarative JavaScript framework.
+  local_base: /cdn/alpinejs/3.14.8/
+  local_url: https://cdn.itisuniqueofficial.com/cdn/alpinejs/3.14.8/cdn.min.js
+  original_source: https://cdn.jsdelivr.net/npm/alpinejs@3.14.8/dist/cdn.min.js
+  license: MIT
+  icon: fa-brands fa-js
+  tags: [javascript, ui, declarative]
+  added: 2026-05-22
+  fallback_note: Use defer so Alpine initializes after HTML parsing.
+  files:
+    - { path: /cdn/alpinejs/3.14.8/cdn.min.js, type: js, size: auto }
+  usage:
+    html: '<script defer src="https://cdn.itisuniqueofficial.com/cdn/alpinejs/3.14.8/cdn.min.js"></script>'
+    js: '<script defer src="https://cdn.itisuniqueofficial.com/cdn/alpinejs/3.14.8/cdn.min.js"></script>'
+- name: Axios
+  slug: axios
+  category: javascript-libraries
+  type: js
+  version: 1.7.9
+  status: active
+  description: Promise-based HTTP client for browsers and Node.js.
+  local_base: /cdn/axios/1.7.9/
+  local_url: https://cdn.itisuniqueofficial.com/cdn/axios/1.7.9/axios.min.js
+  original_source: https://cdn.jsdelivr.net/npm/axios@1.7.9/dist/axios.min.js
+  license: MIT
+  icon: fa-solid fa-cloud-arrow-down
+  tags: [javascript, http, ajax]
+  added: 2026-05-22
+  popular: true
+  fallback_note: Handle network failures in application code.
+  files:
+    - { path: /cdn/axios/1.7.9/axios.min.js, type: js, size: auto }
+  usage:
+    html: '<script src="https://cdn.itisuniqueofficial.com/cdn/axios/1.7.9/axios.min.js"></script>'
+    js: '<script src="https://cdn.itisuniqueofficial.com/cdn/axios/1.7.9/axios.min.js"></script>'
+- name: Lodash
+  slug: lodash
+  category: utilities
+  type: utility
+  version: 4.17.21
+  status: active
+  description: Utility library for arrays, objects, strings, and functions.
+  local_base: /cdn/lodash/4.17.21/
+  local_url: https://cdn.itisuniqueofficial.com/cdn/lodash/4.17.21/lodash.min.js
+  original_source: https://cdn.jsdelivr.net/npm/lodash@4.17.21/lodash.min.js
+  license: MIT
+  icon: fa-solid fa-toolbox
+  tags: [javascript, utility, functional]
+  added: 2026-05-22
+  fallback_note: Prefer native browser APIs when only a small helper is needed.
+  files:
+    - { path: /cdn/lodash/4.17.21/lodash.min.js, type: js, size: auto }
+  usage:
+    html: '<script src="https://cdn.itisuniqueofficial.com/cdn/lodash/4.17.21/lodash.min.js"></script>'
+    js: '<script src="https://cdn.itisuniqueofficial.com/cdn/lodash/4.17.21/lodash.min.js"></script>'
+- name: Chart.js
+  slug: chartjs
+  category: charts
+  type: analytics
+  version: 4.4.7
+  status: active
+  description: Flexible charting library for canvas-based data visualization.
+  local_base: /cdn/chartjs/4.4.7/
+  local_url: https://cdn.itisuniqueofficial.com/cdn/chartjs/4.4.7/chart.umd.min.js
+  original_source: https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js
+  license: MIT
+  icon: fa-solid fa-chart-pie
+  tags: [charts, canvas, analytics]
+  added: 2026-05-22
+  popular: true
+  fallback_note: Provide a text/table fallback for important chart data.
+  files:
+    - { path: /cdn/chartjs/4.4.7/chart.umd.min.js, type: js, size: auto }
+  usage:
+    html: '<script src="https://cdn.itisuniqueofficial.com/cdn/chartjs/4.4.7/chart.umd.min.js"></script>'
+    js: '<script src="https://cdn.itisuniqueofficial.com/cdn/chartjs/4.4.7/chart.umd.min.js"></script>'
+- name: GSAP
+  slug: gsap
+  category: animation
+  type: js
+  version: 3.12.5
+  status: active
+  description: Professional-grade JavaScript animation library.
+  local_base: /cdn/gsap/3.12.5/
+  local_url: https://cdn.itisuniqueofficial.com/cdn/gsap/3.12.5/gsap.min.js
+  original_source: https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js
+  license: Standard no-charge GSAP license
+  icon: fa-solid fa-bolt
+  tags: [animation, motion, javascript]
+  added: 2026-05-22
+  fallback_note: Respect prefers-reduced-motion in production interfaces.
+  files:
+    - { path: /cdn/gsap/3.12.5/gsap.min.js, type: js, size: auto }
+  usage:
+    html: '<script src="https://cdn.itisuniqueofficial.com/cdn/gsap/3.12.5/gsap.min.js"></script>'
+    js: '<script src="https://cdn.itisuniqueofficial.com/cdn/gsap/3.12.5/gsap.min.js"></script>'
+- name: AOS
+  slug: aos
+  category: animation
+  type: ui
+  version: 2.3.4
+  status: active
+  description: Animate On Scroll CSS and JavaScript library.
+  local_base: /cdn/aos/2.3.4/
+  local_url: https://cdn.itisuniqueofficial.com/cdn/aos/2.3.4/aos.css
+  original_source: https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css
+  license: MIT
+  icon: fa-solid fa-person-walking
+  tags: [animation, scroll, css]
+  added: 2026-05-22
+  fallback_note: Avoid scroll animations for critical content visibility.
+  files:
+    - { path: /cdn/aos/2.3.4/aos.css, type: css, size: auto }
+    - { path: /cdn/aos/2.3.4/aos.js, type: js, size: auto }
+  usage:
+    html: '<link rel="stylesheet" href="https://cdn.itisuniqueofficial.com/cdn/aos/2.3.4/aos.css"><script src="https://cdn.itisuniqueofficial.com/cdn/aos/2.3.4/aos.js"></script>'
+    css: '<link rel="stylesheet" href="https://cdn.itisuniqueofficial.com/cdn/aos/2.3.4/aos.css">'
+    js: '<script src="https://cdn.itisuniqueofficial.com/cdn/aos/2.3.4/aos.js"></script>'
+- name: Swiper
+  slug: swiper
+  category: animation
+  type: ui
+  version: 11.1.15
+  status: active
+  description: Touch slider and carousel library.
+  local_base: /cdn/swiper/11.1.15/
+  local_url: https://cdn.itisuniqueofficial.com/cdn/swiper/11.1.15/swiper-bundle.min.css
+  original_source: https://cdn.jsdelivr.net/npm/swiper@11.1.15/swiper-bundle.min.css
+  license: MIT
+  icon: fa-solid fa-sliders
+  tags: [slider, carousel, touch]
+  added: 2026-05-22
+  fallback_note: Keep content accessible when slider JavaScript is unavailable.
+  files:
+    - { path: /cdn/swiper/11.1.15/swiper-bundle.min.css, type: css, size: auto }
+    - { path: /cdn/swiper/11.1.15/swiper-bundle.min.js, type: js, size: auto }
+  usage:
+    html: '<link rel="stylesheet" href="https://cdn.itisuniqueofficial.com/cdn/swiper/11.1.15/swiper-bundle.min.css"><script src="https://cdn.itisuniqueofficial.com/cdn/swiper/11.1.15/swiper-bundle.min.js"></script>'
+    css: '<link rel="stylesheet" href="https://cdn.itisuniqueofficial.com/cdn/swiper/11.1.15/swiper-bundle.min.css">'
+    js: '<script src="https://cdn.itisuniqueofficial.com/cdn/swiper/11.1.15/swiper-bundle.min.js"></script>'
+- name: Prism.js
+  slug: prismjs
+  category: syntax-highlighting
+  type: ui
+  version: 1.29.0
+  status: active
+  description: Lightweight syntax highlighter for code examples.
+  local_base: /cdn/prismjs/1.29.0/
+  local_url: https://cdn.itisuniqueofficial.com/cdn/prismjs/1.29.0/prism.min.css
+  original_source: https://cdn.jsdelivr.net/npm/prismjs@1.29.0/themes/prism.min.css
+  license: MIT
+  icon: fa-solid fa-code
+  tags: [syntax, code, highlighting]
+  added: 2026-05-22
+  fallback_note: Include language components if highlighting languages beyond core markup/css/js.
+  files:
+    - { path: /cdn/prismjs/1.29.0/prism.min.css, type: css, size: auto }
+    - { path: /cdn/prismjs/1.29.0/prism.min.js, type: js, size: auto }
+  usage:
+    html: '<link rel="stylesheet" href="https://cdn.itisuniqueofficial.com/cdn/prismjs/1.29.0/prism.min.css"><script src="https://cdn.itisuniqueofficial.com/cdn/prismjs/1.29.0/prism.min.js"></script>'
+    css: '<link rel="stylesheet" href="https://cdn.itisuniqueofficial.com/cdn/prismjs/1.29.0/prism.min.css">'
+    js: '<script src="https://cdn.itisuniqueofficial.com/cdn/prismjs/1.29.0/prism.min.js"></script>'
+- name: Highlight.js
+  slug: highlightjs
+  category: syntax-highlighting
+  type: ui
+  version: 11.11.1
+  status: active
+  description: Syntax highlighting for the web.
+  local_base: /cdn/highlightjs/11.11.1/
+  local_url: https://cdn.itisuniqueofficial.com/cdn/highlightjs/11.11.1/highlight.min.js
+  original_source: https://cdn.jsdelivr.net/npm/highlight.js@11.11.1/lib/common.min.js
+  license: BSD-3-Clause
+  icon: fa-solid fa-code
+  tags: [syntax, code, highlighting]
+  added: 2026-05-22
+  fallback_note: Include additional languages manually if common build is not enough.
+  files:
+    - { path: /cdn/highlightjs/11.11.1/default.min.css, type: css, size: auto }
+    - { path: /cdn/highlightjs/11.11.1/highlight.min.js, type: js, size: auto }
+  usage:
+    html: '<link rel="stylesheet" href="https://cdn.itisuniqueofficial.com/cdn/highlightjs/11.11.1/default.min.css"><script src="https://cdn.itisuniqueofficial.com/cdn/highlightjs/11.11.1/highlight.min.js"></script>'
+- name: SweetAlert2
+  slug: sweetalert2
+  category: ui-components
+  type: ui
+  version: 11
+  status: active
+  description: Beautiful, responsive replacement for browser alert dialogs.
+  local_base: /cdn/sweetalert2/11/
+  local_url: https://cdn.itisuniqueofficial.com/cdn/sweetalert2/11/sweetalert2.all.min.js
+  original_source: https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.all.min.js
+  license: MIT
+  icon: fa-solid fa-bell
+  tags: [alert, modal, ui]
+  added: 2026-05-22
+  fallback_note: Provide native dialog or inline error fallback for critical flows.
+  files:
+    - { path: /cdn/sweetalert2/11/sweetalert2.all.min.js, type: js, size: auto }
+  usage:
+    html: '<script src="https://cdn.itisuniqueofficial.com/cdn/sweetalert2/11/sweetalert2.all.min.js"></script>'
+- name: Animate.css
+  slug: animatecss
+  category: animation
+  type: css
+  version: 4.1.1
+  status: active
+  description: Ready-to-use CSS animation library.
+  local_base: /cdn/animatecss/4.1.1/
+  local_url: https://cdn.itisuniqueofficial.com/cdn/animatecss/4.1.1/animate.min.css
+  original_source: https://cdn.jsdelivr.net/npm/animate.css@4.1.1/animate.min.css
+  license: MIT
+  icon: fa-solid fa-wand-magic-sparkles
+  tags: [css, animation, effects]
+  added: 2026-05-22
+  fallback_note: Respect reduced-motion preferences.
+  files:
+    - { path: /cdn/animatecss/4.1.1/animate.min.css, type: css, size: auto }
+  usage:
+    html: '<link rel="stylesheet" href="https://cdn.itisuniqueofficial.com/cdn/animatecss/4.1.1/animate.min.css">'
+- name: Normalize.css
+  slug: normalize
+  category: utilities
+  type: css
+  version: 8.0.1
+  status: active
+  description: CSS reset that preserves useful browser defaults.
+  local_base: /cdn/normalize/8.0.1/
+  local_url: https://cdn.itisuniqueofficial.com/cdn/normalize/8.0.1/normalize.min.css
+  original_source: https://cdn.jsdelivr.net/npm/normalize.css@8.0.1/normalize.min.css
+  license: MIT
+  icon: fa-solid fa-code
+  tags: [css, reset, utility]
+  added: 2026-05-22
+  fallback_note: Load before project-specific CSS.
+  files:
+    - { path: /cdn/normalize/8.0.1/normalize.min.css, type: css, size: auto }
+  usage:
+    html: '<link rel="stylesheet" href="https://cdn.itisuniqueofficial.com/cdn/normalize/8.0.1/normalize.min.css">'
+- name: Popper.js
+  slug: popperjs
+  category: ui-components
+  type: js
+  version: 2.11.8
+  status: active
+  description: Tooltip and popover positioning engine.
+  local_base: /cdn/popperjs/2.11.8/
+  local_url: https://cdn.itisuniqueofficial.com/cdn/popperjs/2.11.8/popper.min.js
+  original_source: https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js
+  license: MIT
+  icon: fa-solid fa-location-dot
+  tags: [tooltip, popover, positioning]
+  added: 2026-05-22
+  fallback_note: Bootstrap bundle already includes Popper.
+  files:
+    - { path: /cdn/popperjs/2.11.8/popper.min.js, type: js, size: auto }
+  usage:
+    html: '<script src="https://cdn.itisuniqueofficial.com/cdn/popperjs/2.11.8/popper.min.js"></script>'
+- name: Moment.js
+  slug: moment
+  category: utilities
+  type: js
+  version: 2.30.1
+  status: deprecated
+  description: Date parsing and formatting library in maintenance mode.
+  local_base: /cdn/moment/2.30.1/
+  local_url: https://cdn.itisuniqueofficial.com/cdn/moment/2.30.1/moment.min.js
+  original_source: https://cdn.jsdelivr.net/npm/moment@2.30.1/min/moment.min.js
+  license: MIT
+  icon: fa-solid fa-calendar-days
+  tags: [date, time, utility]
+  added: 2026-05-22
+  fallback_note: Moment is legacy; consider Day.js for new projects.
+  files:
+    - { path: /cdn/moment/2.30.1/moment.min.js, type: js, size: auto }
+  usage:
+    html: '<script src="https://cdn.itisuniqueofficial.com/cdn/moment/2.30.1/moment.min.js"></script>'
+- name: Day.js
+  slug: dayjs
+  category: utilities
+  type: js
+  version: 1.11.13
+  status: active
+  description: Tiny immutable date library with a Moment-compatible API style.
+  local_base: /cdn/dayjs/1.11.13/
+  local_url: https://cdn.itisuniqueofficial.com/cdn/dayjs/1.11.13/dayjs.min.js
+  original_source: https://cdn.jsdelivr.net/npm/dayjs@1.11.13/dayjs.min.js
+  license: MIT
+  icon: fa-solid fa-clock
+  tags: [date, time, utility]
+  added: 2026-05-22
+  fallback_note: Add plugins locally when using advanced date features.
+  files:
+    - { path: /cdn/dayjs/1.11.13/dayjs.min.js, type: js, size: auto }
+  usage:
+    html: '<script src="https://cdn.itisuniqueofficial.com/cdn/dayjs/1.11.13/dayjs.min.js"></script>'
+- name: Toastr
+  slug: toastr
+  category: ui-components
+  type: ui
+  version: 2.1.4
+  status: active
+  description: Simple JavaScript toast notification library.
+  local_base: /cdn/toastr/2.1.4/
+  local_url: https://cdn.itisuniqueofficial.com/cdn/toastr/2.1.4/toastr.min.css
+  original_source: https://cdn.jsdelivr.net/npm/toastr@2.1.4/build/toastr.min.css
+  license: MIT
+  icon: fa-solid fa-message
+  tags: [toast, notification, jquery]
+  added: 2026-05-22
+  fallback_note: Requires jQuery.
+  files:
+    - { path: /cdn/toastr/2.1.4/toastr.min.css, type: css, size: auto }
+    - { path: /cdn/toastr/2.1.4/toastr.min.js, type: js, size: auto }
+  usage:
+    html: '<link rel="stylesheet" href="https://cdn.itisuniqueofficial.com/cdn/toastr/2.1.4/toastr.min.css"><script src="https://cdn.itisuniqueofficial.com/cdn/toastr/2.1.4/toastr.min.js"></script>'
+- name: Notyf
+  slug: notyf
+  category: ui-components
+  type: ui
+  version: 3.10.0
+  status: active
+  description: Minimal toast notification library.
+  local_base: /cdn/notyf/3.10.0/
+  local_url: https://cdn.itisuniqueofficial.com/cdn/notyf/3.10.0/notyf.min.css
+  original_source: https://cdn.jsdelivr.net/npm/notyf@3.10.0/notyf.min.css
+  license: MIT
+  icon: fa-regular fa-message
+  tags: [toast, notification, ui]
+  added: 2026-05-22
+  fallback_note: Use inline alerts for critical messages if JavaScript fails.
+  files:
+    - { path: /cdn/notyf/3.10.0/notyf.min.css, type: css, size: auto }
+    - { path: /cdn/notyf/3.10.0/notyf.min.js, type: js, size: auto }
+  usage:
+    html: '<link rel="stylesheet" href="https://cdn.itisuniqueofficial.com/cdn/notyf/3.10.0/notyf.min.css"><script src="https://cdn.itisuniqueofficial.com/cdn/notyf/3.10.0/notyf.min.js"></script>'
+- name: DOMPurify
+  slug: dompurify
+  category: security
+  type: js
+  version: 3.1.6
+  status: active
+  description: HTML, SVG, and MathML sanitizer for reducing XSS risk.
+  local_base: /cdn/dompurify/3.1.6/
+  local_url: https://cdn.itisuniqueofficial.com/cdn/dompurify/3.1.6/purify.min.js
+  original_source: https://cdn.jsdelivr.net/npm/dompurify@3.1.6/dist/purify.min.js
+  license: Apache-2.0 OR MPL-2.0
+  icon: fa-solid fa-shield-halved
+  tags: [security, xss, sanitizer]
+  added: 2026-05-22
+  fallback_note: Keep current and test sanitizer behavior after upgrades.
+  files:
+    - { path: /cdn/dompurify/3.1.6/purify.min.js, type: js, size: auto }
+  usage:
+    html: '<script src="https://cdn.itisuniqueofficial.com/cdn/dompurify/3.1.6/purify.min.js"></script>'
+- name: Typed.js
+  slug: typedjs
+  category: animation
+  type: js
+  version: 2.1.0
+  status: active
+  description: Typewriter animation library.
+  local_base: /cdn/typedjs/2.1.0/
+  local_url: https://cdn.itisuniqueofficial.com/cdn/typedjs/2.1.0/typed.umd.js
+  original_source: https://cdn.jsdelivr.net/npm/typed.js@2.1.0/dist/typed.umd.js
+  license: MIT
+  icon: fa-solid fa-i-cursor
+  tags: [typing, animation, text]
+  added: 2026-05-22
+  fallback_note: Render final text in HTML for no-JavaScript users.
+  files: [{ path: /cdn/typedjs/2.1.0/typed.umd.js, type: js, size: auto }]
+  usage: { html: '<script src="https://cdn.itisuniqueofficial.com/cdn/typedjs/2.1.0/typed.umd.js"></script>' }
+- name: Particles.js
+  slug: particlesjs
+  category: animation
+  type: js
+  version: 2.0.0
+  status: active
+  description: Lightweight particle backgrounds.
+  local_base: /cdn/particlesjs/2.0.0/
+  local_url: https://cdn.itisuniqueofficial.com/cdn/particlesjs/2.0.0/particles.min.js
+  original_source: https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js
+  license: MIT
+  icon: fa-solid fa-asterisk
+  tags: [particles, animation, canvas]
+  added: 2026-05-22
+  fallback_note: Avoid decorative particles on performance-sensitive pages.
+  files: [{ path: /cdn/particlesjs/2.0.0/particles.min.js, type: js, size: auto }]
+  usage: { html: '<script src="https://cdn.itisuniqueofficial.com/cdn/particlesjs/2.0.0/particles.min.js"></script>' }
+- name: Three.js
+  slug: threejs
+  category: charts
+  type: js
+  version: 0.171.0
+  status: active
+  description: 3D graphics library for WebGL scenes.
+  local_base: /cdn/threejs/0.171.0/
+  local_url: https://cdn.itisuniqueofficial.com/cdn/threejs/0.171.0/three.module.js
+  original_source: https://cdn.jsdelivr.net/npm/three@0.171.0/build/three.module.js
+  license: MIT
+  icon: fa-solid fa-cube
+  tags: [webgl, 3d, graphics]
+  added: 2026-05-22
+  fallback_note: This is an ES module; load with type="module".
+  files: [{ path: /cdn/threejs/0.171.0/three.module.js, type: js, size: auto }]
+  usage: { html: '<script type="module" src="https://cdn.itisuniqueofficial.com/cdn/threejs/0.171.0/three.module.js"></script>' }
+- name: D3.js
+  slug: d3
+  category: charts
+  type: analytics
+  version: 7.9.0
+  status: active
+  description: Data-driven document and visualization library.
+  local_base: /cdn/d3/7.9.0/
+  local_url: https://cdn.itisuniqueofficial.com/cdn/d3/7.9.0/d3.min.js
+  original_source: https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js
+  license: ISC
+  icon: fa-solid fa-chart-area
+  tags: [charts, visualization, svg]
+  added: 2026-05-22
+  fallback_note: Provide textual summaries for complex visualizations.
+  files: [{ path: /cdn/d3/7.9.0/d3.min.js, type: js, size: auto }]
+  usage: { html: '<script src="https://cdn.itisuniqueofficial.com/cdn/d3/7.9.0/d3.min.js"></script>' }
+- name: DataTables
+  slug: datatables
+  category: ui-components
+  type: ui
+  version: 2.1.8
+  status: active
+  description: Interactive table enhancement library.
+  local_base: /cdn/datatables/2.1.8/
+  local_url: https://cdn.itisuniqueofficial.com/cdn/datatables/2.1.8/dataTables.dataTables.min.css
+  original_source: https://cdn.jsdelivr.net/npm/datatables.net-dt@2.1.8/css/dataTables.dataTables.min.css
+  license: MIT
+  icon: fa-solid fa-table
+  tags: [tables, data, ui]
+  added: 2026-05-22
+  fallback_note: Keep semantic HTML tables usable without JavaScript.
+  files:
+    - { path: /cdn/datatables/2.1.8/dataTables.dataTables.min.css, type: css, size: auto }
+    - { path: /cdn/datatables/2.1.8/dataTables.min.js, type: js, size: auto }
+  usage: { html: '<link rel="stylesheet" href="https://cdn.itisuniqueofficial.com/cdn/datatables/2.1.8/dataTables.dataTables.min.css"><script src="https://cdn.itisuniqueofficial.com/cdn/datatables/2.1.8/dataTables.min.js"></script>' }
+- name: Select2
+  slug: select2
+  category: ui-components
+  type: ui
+  version: 4.1.0-rc.0
+  status: active
+  description: Enhanced select boxes with search support.
+  local_base: /cdn/select2/4.1.0-rc.0/
+  local_url: https://cdn.itisuniqueofficial.com/cdn/select2/4.1.0-rc.0/select2.min.css
+  original_source: https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css
+  license: MIT
+  icon: fa-solid fa-list-check
+  tags: [forms, select, jquery]
+  added: 2026-05-22
+  fallback_note: Requires jQuery and usable native select markup.
+  files:
+    - { path: /cdn/select2/4.1.0-rc.0/select2.min.css, type: css, size: auto }
+    - { path: /cdn/select2/4.1.0-rc.0/select2.min.js, type: js, size: auto }
+  usage: { html: '<link rel="stylesheet" href="https://cdn.itisuniqueofficial.com/cdn/select2/4.1.0-rc.0/select2.min.css"><script src="https://cdn.itisuniqueofficial.com/cdn/select2/4.1.0-rc.0/select2.min.js"></script>' }
+- name: Cropper.js
+  slug: cropperjs
+  category: ui-components
+  type: ui
+  version: 1.6.2
+  status: active
+  description: JavaScript image cropper.
+  local_base: /cdn/cropperjs/1.6.2/
+  local_url: https://cdn.itisuniqueofficial.com/cdn/cropperjs/1.6.2/cropper.min.css
+  original_source: https://cdn.jsdelivr.net/npm/cropperjs@1.6.2/dist/cropper.min.css
+  license: MIT
+  icon: fa-solid fa-crop-simple
+  tags: [image, crop, ui]
+  added: 2026-05-22
+  fallback_note: Validate image uploads server-side too.
+  files:
+    - { path: /cdn/cropperjs/1.6.2/cropper.min.css, type: css, size: auto }
+    - { path: /cdn/cropperjs/1.6.2/cropper.min.js, type: js, size: auto }
+  usage: { html: '<link rel="stylesheet" href="https://cdn.itisuniqueofficial.com/cdn/cropperjs/1.6.2/cropper.min.css"><script src="https://cdn.itisuniqueofficial.com/cdn/cropperjs/1.6.2/cropper.min.js"></script>' }
+- name: Dropzone.js
+  slug: dropzone
+  category: ui-components
+  type: ui
+  version: 5.9.3
+  status: active
+  description: Drag-and-drop file upload UI.
+  local_base: /cdn/dropzone/5.9.3/
+  local_url: https://cdn.itisuniqueofficial.com/cdn/dropzone/5.9.3/dropzone.min.css
+  original_source: https://cdn.jsdelivr.net/npm/dropzone@5.9.3/dist/min/dropzone.min.css
+  license: MIT
+  icon: fa-solid fa-upload
+  tags: [upload, files, ui]
+  added: 2026-05-22
+  fallback_note: Provide regular file inputs for no-JavaScript uploads.
+  files:
+    - { path: /cdn/dropzone/5.9.3/dropzone.min.css, type: css, size: auto }
+    - { path: /cdn/dropzone/5.9.3/dropzone.min.js, type: js, size: auto }
+  usage: { html: '<link rel="stylesheet" href="https://cdn.itisuniqueofficial.com/cdn/dropzone/5.9.3/dropzone.min.css"><script src="https://cdn.itisuniqueofficial.com/cdn/dropzone/5.9.3/dropzone.min.js"></script>' }
+- name: FilePond
+  slug: filepond
+  category: ui-components
+  type: ui
+  version: 4.32.7
+  status: active
+  description: Flexible JavaScript file upload component.
+  local_base: /cdn/filepond/4.32.7/
+  local_url: https://cdn.itisuniqueofficial.com/cdn/filepond/4.32.7/filepond.min.css
+  original_source: https://cdn.jsdelivr.net/npm/filepond@4.32.7/dist/filepond.min.css
+  license: MIT
+  icon: fa-solid fa-file-arrow-up
+  tags: [upload, files, ui]
+  added: 2026-05-22
+  fallback_note: Add plugin files locally when using previews or validation plugins.
+  files:
+    - { path: /cdn/filepond/4.32.7/filepond.min.css, type: css, size: auto }
+    - { path: /cdn/filepond/4.32.7/filepond.min.js, type: js, size: auto }
+  usage: { html: '<link rel="stylesheet" href="https://cdn.itisuniqueofficial.com/cdn/filepond/4.32.7/filepond.min.css"><script src="https://cdn.itisuniqueofficial.com/cdn/filepond/4.32.7/filepond.min.js"></script>' }
+- name: QRCode.js
+  slug: qrcodejs
+  category: utilities
+  type: js
+  version: 1.0.0
+  status: active
+  description: Browser QR code generator.
+  local_base: /cdn/qrcodejs/1.0.0/
+  local_url: https://cdn.itisuniqueofficial.com/cdn/qrcodejs/1.0.0/qrcode.min.js
+  original_source: https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js
+  license: MIT
+  icon: fa-solid fa-qrcode
+  tags: [qr, generator, utility]
+  added: 2026-05-22
+  fallback_note: Validate encoded content before generating QR codes.
+  files: [{ path: /cdn/qrcodejs/1.0.0/qrcode.min.js, type: js, size: auto }]
+  usage: { html: '<script src="https://cdn.itisuniqueofficial.com/cdn/qrcodejs/1.0.0/qrcode.min.js"></script>' }
+- name: JSZip
+  slug: jszip
+  category: utilities
+  type: js
+  version: 3.10.1
+  status: active
+  description: Create, read, and edit ZIP files in JavaScript.
+  local_base: /cdn/jszip/3.10.1/
+  local_url: https://cdn.itisuniqueofficial.com/cdn/jszip/3.10.1/jszip.min.js
+  original_source: https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js
+  license: MIT OR GPL-3.0
+  icon: fa-solid fa-file-zipper
+  tags: [zip, files, utility]
+  added: 2026-05-22
+  fallback_note: Large ZIP operations can block the main thread.
+  files: [{ path: /cdn/jszip/3.10.1/jszip.min.js, type: js, size: auto }]
+  usage: { html: '<script src="https://cdn.itisuniqueofficial.com/cdn/jszip/3.10.1/jszip.min.js"></script>' }
+- name: html2canvas
+  slug: html2canvas
+  category: utilities
+  type: js
+  version: 1.4.1
+  status: active
+  description: Screenshots of DOM nodes using canvas.
+  local_base: /cdn/html2canvas/1.4.1/
+  local_url: https://cdn.itisuniqueofficial.com/cdn/html2canvas/1.4.1/html2canvas.min.js
+  original_source: https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js
+  license: MIT
+  icon: fa-solid fa-camera
+  tags: [canvas, screenshot, utility]
+  added: 2026-05-22
+  fallback_note: Cross-origin images need proper CORS headers.
+  files: [{ path: /cdn/html2canvas/1.4.1/html2canvas.min.js, type: js, size: auto }]
+  usage: { html: '<script src="https://cdn.itisuniqueofficial.com/cdn/html2canvas/1.4.1/html2canvas.min.js"></script>' }
+- name: jsPDF
+  slug: jspdf
+  category: utilities
+  type: js
+  version: 2.5.2
+  status: active
+  description: Generate PDF files in JavaScript.
+  local_base: /cdn/jspdf/2.5.2/
+  local_url: https://cdn.itisuniqueofficial.com/cdn/jspdf/2.5.2/jspdf.umd.min.js
+  original_source: https://cdn.jsdelivr.net/npm/jspdf@2.5.2/dist/jspdf.umd.min.js
+  license: MIT
+  icon: fa-solid fa-file-pdf
+  tags: [pdf, export, utility]
+  added: 2026-05-22
+  fallback_note: Test fonts and page sizes for generated documents.
+  files: [{ path: /cdn/jspdf/2.5.2/jspdf.umd.min.js, type: js, size: auto }]
+  usage: { html: '<script src="https://cdn.itisuniqueofficial.com/cdn/jspdf/2.5.2/jspdf.umd.min.js"></script>' }
+- name: Validator.js
+  slug: validatorjs
+  category: security
+  type: js
+  version: 13.12.0
+  status: active
+  description: String validation and sanitization helpers.
+  local_base: /cdn/validatorjs/13.12.0/
+  local_url: https://cdn.itisuniqueofficial.com/cdn/validatorjs/13.12.0/validator.min.js
+  original_source: https://cdn.jsdelivr.net/npm/validator@13.12.0/validator.min.js
+  license: MIT
+  icon: fa-solid fa-check-double
+  tags: [validation, security, forms]
+  added: 2026-05-22
+  fallback_note: Client validation must not replace server-side validation.
+  files: [{ path: /cdn/validatorjs/13.12.0/validator.min.js, type: js, size: auto }]
+  usage: { html: '<script src="https://cdn.itisuniqueofficial.com/cdn/validatorjs/13.12.0/validator.min.js"></script>' }
+- name: FullCalendar
+  slug: fullcalendar
+  category: ui-components
+  type: ui
+  version: 6.1.15
+  status: active
+  description: Full-sized drag-and-drop calendar library.
+  local_base: /cdn/fullcalendar/6.1.15/
+  local_url: https://cdn.itisuniqueofficial.com/cdn/fullcalendar/6.1.15/index.global.min.js
+  original_source: https://cdn.jsdelivr.net/npm/fullcalendar@6.1.15/index.global.min.js
+  license: MIT
+  icon: fa-solid fa-calendar
+  tags: [calendar, scheduling, ui]
+  added: 2026-05-22
+  fallback_note: Provide list views for no-JavaScript users.
+  files: [{ path: /cdn/fullcalendar/6.1.15/index.global.min.js, type: js, size: auto }]
+  usage: { html: '<script src="https://cdn.itisuniqueofficial.com/cdn/fullcalendar/6.1.15/index.global.min.js"></script>' }
+- name: TinyMCE
+  slug: tinymce
+  category: ui-components
+  type: ui
+  version: 7.6.1
+  status: active
+  description: Rich text editor entry script.
+  local_base: /cdn/tinymce/7.6.1/
+  local_url: https://cdn.itisuniqueofficial.com/cdn/tinymce/7.6.1/tinymce.min.js
+  original_source: https://cdn.jsdelivr.net/npm/tinymce@7.6.1/tinymce.min.js
+  license: GPL-2.0-or-later
+  icon: fa-solid fa-pen-to-square
+  tags: [editor, wysiwyg, ui]
+  added: 2026-05-22
+  fallback_note: TinyMCE may require local skins, themes, icons, and plugins for full offline use.
+  files: [{ path: /cdn/tinymce/7.6.1/tinymce.min.js, type: js, size: auto }]
+  usage: { html: '<script src="https://cdn.itisuniqueofficial.com/cdn/tinymce/7.6.1/tinymce.min.js"></script>' }
+- name: CKEditor
+  slug: ckeditor
+  category: ui-components
+  type: ui
+  version: 43.3.1
+  status: active
+  description: Classic CKEditor build.
+  local_base: /cdn/ckeditor/43.3.1/
+  local_url: https://cdn.itisuniqueofficial.com/cdn/ckeditor/43.3.1/ckeditor.js
+  original_source: https://cdn.jsdelivr.net/npm/@ckeditor/ckeditor5-build-classic@43.3.1/build/ckeditor.js
+  license: GPL-2.0-or-later
+  icon: fa-solid fa-keyboard
+  tags: [editor, wysiwyg, ui]
+  added: 2026-05-22
+  fallback_note: Confirm license requirements before production use.
+  files: [{ path: /cdn/ckeditor/43.3.1/ckeditor.js, type: js, size: auto }]
+  usage: { html: '<script src="https://cdn.itisuniqueofficial.com/cdn/ckeditor/43.3.1/ckeditor.js"></script>' }
+- name: Monaco Editor
+  slug: monaco-editor
+  category: syntax-highlighting
+  type: ui
+  version: 0.52.2
+  status: experimental
+  description: VS Code editor loader file.
+  local_base: /cdn/monaco-editor/0.52.2/
+  local_url: https://cdn.itisuniqueofficial.com/cdn/monaco-editor/0.52.2/vs/loader.js
+  original_source: https://cdn.jsdelivr.net/npm/monaco-editor@0.52.2/min/vs/loader.js
+  license: MIT
+  icon: fa-solid fa-laptop-code
+  tags: [editor, code, ide]
+  added: 2026-05-22
+  fallback_note: Monaco requires additional /vs assets for full local operation.
+  files: [{ path: /cdn/monaco-editor/0.52.2/vs/loader.js, type: js, size: auto }]
+  usage: { html: '<script src="https://cdn.itisuniqueofficial.com/cdn/monaco-editor/0.52.2/vs/loader.js"></script>' }
+- name: CodeMirror
+  slug: codemirror
+  category: syntax-highlighting
+  type: ui
+  version: 5.65.18
+  status: active
+  description: Browser code editor library.
+  local_base: /cdn/codemirror/5.65.18/
+  local_url: https://cdn.itisuniqueofficial.com/cdn/codemirror/5.65.18/codemirror.css
+  original_source: https://cdn.jsdelivr.net/npm/codemirror@5.65.18/lib/codemirror.css
+  license: MIT
+  icon: fa-solid fa-code
+  tags: [editor, code, syntax]
+  added: 2026-05-22
+  fallback_note: Add modes and addons locally as needed.
+  files:
+    - { path: /cdn/codemirror/5.65.18/codemirror.css, type: css, size: auto }
+    - { path: /cdn/codemirror/5.65.18/codemirror.js, type: js, size: auto }
+  usage: { html: '<link rel="stylesheet" href="https://cdn.itisuniqueofficial.com/cdn/codemirror/5.65.18/codemirror.css"><script src="https://cdn.itisuniqueofficial.com/cdn/codemirror/5.65.18/codemirror.js"></script>' }
+- name: Leaflet
+  slug: leaflet
+  category: charts
+  type: ui
+  version: 1.9.4
+  status: active
+  description: Mobile-friendly interactive maps.
+  local_base: /cdn/leaflet/1.9.4/
+  local_url: https://cdn.itisuniqueofficial.com/cdn/leaflet/1.9.4/leaflet.css
+  original_source: https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css
+  license: BSD-2-Clause
+  icon: fa-solid fa-map
+  tags: [maps, geo, ui]
+  added: 2026-05-22
+  fallback_note: Leaflet CSS may reference image assets if default markers are used.
+  files:
+    - { path: /cdn/leaflet/1.9.4/leaflet.css, type: css, size: auto }
+    - { path: /cdn/leaflet/1.9.4/leaflet.js, type: js, size: auto }
+  usage: { html: '<link rel="stylesheet" href="https://cdn.itisuniqueofficial.com/cdn/leaflet/1.9.4/leaflet.css"><script src="https://cdn.itisuniqueofficial.com/cdn/leaflet/1.9.4/leaflet.js"></script>' }
+- name: OpenLayers
+  slug: openlayers
+  category: charts
+  type: ui
+  version: 10.3.1
+  status: active
+  description: High-performance mapping library.
+  local_base: /cdn/openlayers/10.3.1/
+  local_url: https://cdn.itisuniqueofficial.com/cdn/openlayers/10.3.1/ol.css
+  original_source: https://cdn.jsdelivr.net/npm/ol@10.3.1/ol.css
+  license: BSD-2-Clause
+  icon: fa-solid fa-map-location-dot
+  tags: [maps, geo, visualization]
+  added: 2026-05-22
+  fallback_note: Confirm projection and asset needs for advanced map layers.
+  files:
+    - { path: /cdn/openlayers/10.3.1/ol.css, type: css, size: auto }
+    - { path: /cdn/openlayers/10.3.1/ol.js, type: js, size: auto }
+  usage: { html: '<link rel="stylesheet" href="https://cdn.itisuniqueofficial.com/cdn/openlayers/10.3.1/ol.css"><script src="https://cdn.itisuniqueofficial.com/cdn/openlayers/10.3.1/ol.js"></script>' }
+- name: Splide
+  slug: splide
+  category: animation
+  type: ui
+  version: 4.1.4
+  status: active
+  description: Lightweight accessible slider.
+  local_base: /cdn/splide/4.1.4/
+  local_url: https://cdn.itisuniqueofficial.com/cdn/splide/4.1.4/splide.min.css
+  original_source: https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css
+  license: MIT
+  icon: fa-solid fa-images
+  tags: [slider, carousel, ui]
+  added: 2026-05-22
+  fallback_note: Ensure carousel content remains reachable without JavaScript.
+  files:
+    - { path: /cdn/splide/4.1.4/splide.min.css, type: css, size: auto }
+    - { path: /cdn/splide/4.1.4/splide.min.js, type: js, size: auto }
+  usage: { html: '<link rel="stylesheet" href="https://cdn.itisuniqueofficial.com/cdn/splide/4.1.4/splide.min.css"><script src="https://cdn.itisuniqueofficial.com/cdn/splide/4.1.4/splide.min.js"></script>' }
+- name: Glide.js
+  slug: glidejs
+  category: animation
+  type: ui
+  version: 3.7.1
+  status: active
+  description: Dependency-free slider and carousel.
+  local_base: /cdn/glidejs/3.7.1/
+  local_url: https://cdn.itisuniqueofficial.com/cdn/glidejs/3.7.1/glide.core.min.css
+  original_source: https://cdn.jsdelivr.net/npm/@glidejs/glide@3.7.1/dist/css/glide.core.min.css
+  license: MIT
+  icon: fa-solid fa-panorama
+  tags: [slider, carousel, ui]
+  added: 2026-05-22
+  fallback_note: Include theme CSS separately if project needs default theme styles.
+  files:
+    - { path: /cdn/glidejs/3.7.1/glide.core.min.css, type: css, size: auto }
+    - { path: /cdn/glidejs/3.7.1/glide.min.js, type: js, size: auto }
+  usage: { html: '<link rel="stylesheet" href="https://cdn.itisuniqueofficial.com/cdn/glidejs/3.7.1/glide.core.min.css"><script src="https://cdn.itisuniqueofficial.com/cdn/glidejs/3.7.1/glide.min.js"></script>' }
+- name: Tippy.js
+  slug: tippyjs
+  category: ui-components
+  type: ui
+  version: 6.3.7
+  status: active
+  description: Tooltip and popover library.
+  local_base: /cdn/tippyjs/6.3.7/
+  local_url: https://cdn.itisuniqueofficial.com/cdn/tippyjs/6.3.7/tippy.css
+  original_source: https://cdn.jsdelivr.net/npm/tippy.js@6.3.7/dist/tippy.css
+  license: MIT
+  icon: fa-solid fa-comment-dots
+  tags: [tooltip, popover, ui]
+  added: 2026-05-22
+  fallback_note: Requires Popper behavior bundled in the UMD file.
+  files:
+    - { path: /cdn/tippyjs/6.3.7/tippy.css, type: css, size: auto }
+    - { path: /cdn/tippyjs/6.3.7/tippy-bundle.umd.min.js, type: js, size: auto }
+  usage: { html: '<link rel="stylesheet" href="https://cdn.itisuniqueofficial.com/cdn/tippyjs/6.3.7/tippy.css"><script src="https://cdn.itisuniqueofficial.com/cdn/tippyjs/6.3.7/tippy-bundle.umd.min.js"></script>' }
+- name: MicroModal
+  slug: micromodal
+  category: ui-components
+  type: js
+  version: 0.4.10
+  status: active
+  description: Tiny accessible modal dialog library.
+  local_base: /cdn/micromodal/0.4.10/
+  local_url: https://cdn.itisuniqueofficial.com/cdn/micromodal/0.4.10/micromodal.min.js
+  original_source: https://cdn.jsdelivr.net/npm/micromodal@0.4.10/dist/micromodal.min.js
+  license: MIT
+  icon: fa-solid fa-window-maximize
+  tags: [modal, dialog, accessibility]
+  added: 2026-05-22
+  fallback_note: Provide semantic dialog markup and focus management.
+  files: [{ path: /cdn/micromodal/0.4.10/micromodal.min.js, type: js, size: auto }]
+  usage: { html: '<script src="https://cdn.itisuniqueofficial.com/cdn/micromodal/0.4.10/micromodal.min.js"></script>' }
+- name: Fuse.js
+  slug: fusejs
+  category: utilities
+  type: js
+  version: 7.0.0
+  status: active
+  description: Lightweight fuzzy-search library.
+  local_base: /cdn/fusejs/7.0.0/
+  local_url: https://cdn.itisuniqueofficial.com/cdn/fusejs/7.0.0/fuse.min.js
+  original_source: https://cdn.jsdelivr.net/npm/fuse.js@7.0.0/dist/fuse.min.js
+  license: Apache-2.0
+  icon: fa-solid fa-magnifying-glass
+  tags: [search, fuzzy, utility]
+  added: 2026-05-22
+  fallback_note: Keep searchable indexes small for client-side performance.
+  files: [{ path: /cdn/fusejs/7.0.0/fuse.min.js, type: js, size: auto }]
+  usage: { html: '<script src="https://cdn.itisuniqueofficial.com/cdn/fusejs/7.0.0/fuse.min.js"></script>' }
+- name: Masonry
+  slug: masonry
+  category: utilities
+  type: js
+  version: 4.2.2
+  status: active
+  description: Cascading grid layout library.
+  local_base: /cdn/masonry/4.2.2/
+  local_url: https://cdn.itisuniqueofficial.com/cdn/masonry/4.2.2/masonry.pkgd.min.js
+  original_source: https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js
+  license: MIT
+  icon: fa-solid fa-border-all
+  tags: [layout, grid, masonry]
+  added: 2026-05-22
+  fallback_note: Use normal CSS grid as a no-JavaScript fallback.
+  files: [{ path: /cdn/masonry/4.2.2/masonry.pkgd.min.js, type: js, size: auto }]
+  usage: { html: '<script src="https://cdn.itisuniqueofficial.com/cdn/masonry/4.2.2/masonry.pkgd.min.js"></script>' }
+- name: ImagesLoaded
+  slug: imagesloaded
+  category: utilities
+  type: js
+  version: 5.0.0
+  status: active
+  description: Detect when images have loaded.
+  local_base: /cdn/imagesloaded/5.0.0/
+  local_url: https://cdn.itisuniqueofficial.com/cdn/imagesloaded/5.0.0/imagesloaded.pkgd.min.js
+  original_source: https://cdn.jsdelivr.net/npm/imagesloaded@5.0.0/imagesloaded.pkgd.min.js
+  license: MIT
+  icon: fa-solid fa-image
+  tags: [images, layout, utility]
+  added: 2026-05-22
+  fallback_note: Native image loading events may be enough for simple cases.
+  files: [{ path: /cdn/imagesloaded/5.0.0/imagesloaded.pkgd.min.js, type: js, size: auto }]
+  usage: { html: '<script src="https://cdn.itisuniqueofficial.com/cdn/imagesloaded/5.0.0/imagesloaded.pkgd.min.js"></script>' }
+- name: Isotope
+  slug: isotope
+  category: utilities
+  type: js
+  version: 3.0.6
+  status: active
+  description: Filterable and sortable layouts.
+  local_base: /cdn/isotope/3.0.6/
+  local_url: https://cdn.itisuniqueofficial.com/cdn/isotope/3.0.6/isotope.pkgd.min.js
+  original_source: https://cdn.jsdelivr.net/npm/isotope-layout@3.0.6/dist/isotope.pkgd.min.js
+  license: GPL-3.0-or-commercial
+  icon: fa-solid fa-filter
+  tags: [layout, filter, sort]
+  added: 2026-05-22
+  fallback_note: Confirm license before commercial use.
+  files: [{ path: /cdn/isotope/3.0.6/isotope.pkgd.min.js, type: js, size: auto }]
+  usage: { html: '<script src="https://cdn.itisuniqueofficial.com/cdn/isotope/3.0.6/isotope.pkgd.min.js"></script>' }

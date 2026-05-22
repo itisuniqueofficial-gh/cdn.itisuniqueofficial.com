@@ -1,0 +1,22 @@
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <p class="eyebrow">Local CDN Platform</p>
+      <h1>{{ include.title | default: page.title }}</h1>
+      <p>{{ include.description | default: page.description }}</p>
+      <form class="hero-search" action="{{ '/search/' | relative_url }}" method="get">
+        <label class="sr-only" for="hero-search">Search CDN assets</label>
+        <input id="hero-search" name="q" type="search" placeholder="Search libraries, versions, tags, and files">
+        <button class="button" type="submit">Search</button>
+      </form>
+    </div>
+    <div class="hero-panel">
+      <h2>Platform Stats</h2>
+      <ul>
+        <li><i class="fa-solid fa-box" aria-hidden="true"></i><span>Total CDN assets</span><strong>{{ site.data.cdns | size }}</strong></li>
+        <li><i class="fa-solid fa-layer-group" aria-hidden="true"></i><span>Categories</span><strong>{{ site.data.categories | size }}</strong></li>
+        <li><i class="fa-solid fa-server" aria-hidden="true"></i><span>Base URL</span><strong>local</strong></li>
+      </ul>
+    </div>
+  </div>
+</section>

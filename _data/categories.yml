@@ -1,0 +1,36 @@
+- name: CSS Frameworks
+  slug: css-frameworks
+  icon: fa-brands fa-css3-alt
+  description: Locally hosted CSS frameworks and stylesheet systems.
+- name: JavaScript Libraries
+  slug: javascript-libraries
+  icon: fa-brands fa-js
+  description: Local JavaScript libraries for browser features and app behavior.
+- name: Icon Libraries
+  slug: icon-libraries
+  icon: fa-solid fa-icons
+  description: Local icon font and symbol libraries.
+- name: Animation
+  slug: animation
+  icon: fa-solid fa-wand-magic-sparkles
+  description: Local animation, motion, slider, and interaction libraries.
+- name: Charts
+  slug: charts
+  icon: fa-solid fa-chart-line
+  description: Local charting, visualization, and map display libraries.
+- name: Utilities
+  slug: utilities
+  icon: fa-solid fa-toolbox
+  description: Local utilities, helpers, date tools, files, and layout helpers.
+- name: Syntax Highlighting
+  slug: syntax-highlighting
+  icon: fa-solid fa-code
+  description: Local code highlighting and editor assets.
+- name: UI Components
+  slug: ui-components
+  icon: fa-solid fa-window-restore
+  description: Local UI components, notifications, modals, and form widgets.
+- name: Security
+  slug: security
+  icon: fa-solid fa-shield-halved
+  description: Local validation and browser security libraries.

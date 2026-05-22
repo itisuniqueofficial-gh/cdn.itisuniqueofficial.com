@@ -1,0 +1,6 @@
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":{{ site.title | jsonify }},"url":{{ site.url | jsonify }},"description":{{ site.description | jsonify }},"potentialAction":{"@type":"SearchAction","target":"{{ site.url }}/search/?q={search_term_string}","query-input":"required name=search_term_string"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":{{ site.organization.name | jsonify }},"url":{{ site.organization.url | jsonify }},"logo":{{ site.organization.logo | absolute_url | jsonify }}}
+</script>

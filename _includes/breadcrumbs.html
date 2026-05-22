@@ -1,0 +1,22 @@
+{% assign crumbs = page.url | remove:'/index.html' | split:'/' %}
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+  <ol>
+    <li><a href="{{ '/' | relative_url }}">Home</a></li>
+    {% assign built = '' %}
+    {% for crumb in crumbs %}
+      {% unless crumb == '' %}
+        {% assign built = built | append: '/' | append: crumb %}
+        <li>
+          {% if forloop.last %}
+            <span aria-current="page">{{ page.title | default: crumb | replace: '-', ' ' | capitalize }}</span>
+          {% else %}
+            <a href="{{ built | append: '/' | relative_url }}">{{ crumb | replace: '-', ' ' | capitalize }}</a>
+          {% endif %}
+        </li>
+      {% endunless %}
+    {% endfor %}
+  </ol>
+</nav>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"{{ '/' | absolute_url }}"}{% assign position = 1 %}{% assign built = '' %}{% for crumb in crumbs %}{% unless crumb == '' %}{% assign position = position | plus: 1 %}{% assign built = built | append: '/' | append: crumb %},{"@type":"ListItem","position":{{ position }},"name":{% if forloop.last %}{{ page.title | jsonify }}{% else %}{{ crumb | replace: '-', ' ' | capitalize | jsonify }}{% endif %},"item":"{{ built | append: '/' | absolute_url }}"}{% endunless %}{% endfor %}]}
+</script>

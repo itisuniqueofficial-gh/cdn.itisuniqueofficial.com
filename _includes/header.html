@@ -1,0 +1,20 @@
+<header class="site-header" id="site-header">
+  <div class="container header-inner">
+    <a class="site-brand" href="{{ '/' | relative_url }}" aria-label="{{ site.title }} home">
+      <img src="{{ '/assets/img/logo.svg' | relative_url }}" alt="It Is Unique Official logo" width="36" height="36">
+      <span>CDN Directory</span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">
+      <span class="sr-only">Toggle navigation</span>
+      <i class="fa-solid fa-bars" aria-hidden="true"></i>
+    </button>
+    <button class="theme-toggle" type="button" aria-label="Toggle dark mode">
+      <i class="fa-solid fa-circle-half-stroke" aria-hidden="true"></i>
+    </button>
+    <nav class="primary-nav" id="primary-navigation" aria-label="Primary navigation">
+      {% for item in site.data.navigation %}
+        <a href="{{ item.url | relative_url }}" {% if page.url == item.url %}aria-current="page"{% endif %}>{{ item.label }}</a>
+      {% endfor %}
+    </nav>
+  </div>
+</header>

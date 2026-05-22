@@ -1,0 +1,10 @@
+- label: Home
+  url: /
+- label: Library
+  url: /library/
+- label: Search
+  url: /search/
+- label: Status
+  url: /status/
+- label: Docs
+  url: /docs/cdn-mapping/

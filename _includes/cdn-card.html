@@ -1,0 +1,63 @@
+{% assign cdn = include.cdn %}
+{% assign uid = cdn.slug | append: '-' | append: cdn.version | slugify %}
+{% assign category = site.data.categories | where: 'slug', cdn.category | first %}
+{% assign paths = cdn.files | map: 'path' | join: ' ' %}
+<article class="cdn-card" data-name="{{ cdn.name | downcase | escape }}" data-category="{{ cdn.category | downcase | escape }}" data-version="{{ cdn.version | downcase | escape }}" data-type="{{ cdn.type | downcase | escape }}" data-status="{{ cdn.status | downcase | escape }}" data-tags="{{ cdn.tags | join: ' ' | downcase | escape }}" data-description="{{ cdn.description | downcase | escape }}" data-files="{{ paths | downcase | escape }}" data-added="{{ cdn.added }}">
+  <header class="cdn-card-header">
+    <div class="cdn-icon" aria-hidden="true"><i class="{{ cdn.icon }}"></i></div>
+    <div>
+      <h3>{{ cdn.name }}</h3>
+      <p class="cdn-meta">{{ category.name | default: cdn.category }}</p>
+    </div>
+  </header>
+  <div class="badge-row" aria-label="Badges for {{ cdn.name }}">
+    <span class="badge">{{ category.name | default: cdn.category }}</span>
+    <span class="badge">v{{ cdn.version }}</span>
+    <span class="badge">{{ cdn.type }}</span>
+    <span class="badge status-{{ cdn.status | downcase }}">{{ cdn.status }}</span>
+  </div>
+  {% if cdn.status == 'deprecated' %}<p class="notice small">Deprecated: keep available for old projects, but avoid for new builds.</p>{% endif %}
+  <p>{{ cdn.description }}</p>
+  <div class="code-block">
+    <label for="url-{{ uid }}">Local CDN URL</label>
+    <code id="url-{{ uid }}">{{ cdn.local_url }}</code>
+    <button class="copy-button" type="button" data-copy-target="url-{{ uid }}">Copy URL</button>
+  </div>
+  {% if cdn.usage.html %}
+  <div class="code-block">
+    <label for="usage-html-{{ uid }}">HTML usage</label>
+    <pre id="usage-html-{{ uid }}"><code>{{ cdn.usage.html | escape }}</code></pre>
+    <button class="copy-button" type="button" data-copy-target="usage-html-{{ uid }}">Copy HTML</button>
+  </div>
+  {% endif %}
+  {% if cdn.usage.css %}
+  <div class="code-block optional-snippet">
+    <label for="usage-css-{{ uid }}">CSS import</label>
+    <pre id="usage-css-{{ uid }}"><code>{{ cdn.usage.css | escape }}</code></pre>
+    <button class="copy-button" type="button" data-copy-target="usage-css-{{ uid }}">Copy CSS</button>
+  </div>
+  {% endif %}
+  {% if cdn.usage.js %}
+  <div class="code-block optional-snippet">
+    <label for="usage-js-{{ uid }}">JS script</label>
+    <pre id="usage-js-{{ uid }}"><code>{{ cdn.usage.js | escape }}</code></pre>
+    <button class="copy-button" type="button" data-copy-target="usage-js-{{ uid }}">Copy JS</button>
+  </div>
+  {% endif %}
+  <details class="file-list">
+    <summary>Files included ({{ cdn.files | size }})</summary>
+    <ul>
+      {% for file in cdn.files %}
+        <li><span class="badge">{{ file.type }}</span> <code>{{ file.path }}</code></li>
+      {% endfor %}
+    </ul>
+  </details>
+  <dl class="cdn-details">
+    <div><dt>License</dt><dd>{{ cdn.license }}</dd></div>
+    <div><dt>Original source</dt><dd><a href="{{ cdn.original_source }}" rel="noopener noreferrer" target="_blank">Source URL</a></dd></div>
+    <div><dt>Fallback note</dt><dd>{{ cdn.fallback_note }}</dd></div>
+  </dl>
+  <div class="tag-list" aria-label="Tags for {{ cdn.name }}">
+    {% for tag in cdn.tags %}<span>{{ tag }}</span>{% endfor %}
+  </div>
+</article>

@@ -1,0 +1,25 @@
+---
+layout: default
+title: Local CDN Library Platform
+description: Search and copy locally hosted, versioned CDN files for CSS, JavaScript, icons, UI components, charts, security, and utilities.
+---
+{% assign latest = site.data.cdns | sort: 'added' | reverse %}
+{% include hero.html title="Developer-first local CDN library." description="All listed assets are mirrored locally, versioned under /cdn/, searchable from YAML data, and served with public URLs from https://cdn.itisuniqueofficial.com." %}
+<section class="section-block">
+  <div class="container">
+    <div class="section-heading"><h2>Browse Categories</h2><p>Every card is generated from <code>_data/categories.yml</code> and <code>_data/cdns.yml</code>.</p></div>
+    <div class="category-grid">{% for category in site.data.categories %}{% include category-card.html category=category %}{% endfor %}</div>
+  </div>
+</section>
+<section class="section-block muted">
+  <div class="container">
+    <div class="section-heading"><h2>Latest Added</h2><p>Newest local CDN registry entries.</p></div>
+    <div class="cdn-grid compact-grid">{% for cdn in latest limit:8 %}{% include cdn-card.html cdn=cdn %}{% endfor %}</div>
+  </div>
+</section>
+<section class="section-block">
+  <div class="container">
+    <div class="section-heading"><h2>Popular CDN Assets</h2><p>Commonly used local libraries and frameworks.</p></div>
+    <div class="cdn-grid compact-grid">{% assign popular = site.data.cdns | where: 'popular', true %}{% for cdn in popular %}{% include cdn-card.html cdn=cdn %}{% endfor %}</div>
+  </div>
+</section>

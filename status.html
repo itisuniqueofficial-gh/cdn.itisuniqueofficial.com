@@ -1,0 +1,21 @@
+---
+layout: page
+title: CDN Status
+description: Local CDN registry status, deprecated assets, and version health overview.
+permalink: /status/
+---
+{% assign active = site.data.cdns | where: 'status', 'active' %}
+{% assign deprecated = site.data.cdns | where: 'status', 'deprecated' %}
+{% assign experimental = site.data.cdns | where: 'status', 'experimental' %}
+<div class="status-grid">
+  <div class="status-box"><strong>{{ site.data.cdns | size }}</strong><span>Total entries</span></div>
+  <div class="status-box"><strong>{{ active | size }}</strong><span>Active</span></div>
+  <div class="status-box"><strong>{{ deprecated | size }}</strong><span>Deprecated</span></div>
+  <div class="status-box"><strong>{{ experimental | size }}</strong><span>Experimental</span></div>
+</div>
+<h2>Deprecated Libraries</h2>
+{% if deprecated.size > 0 %}
+<ul>{% for cdn in deprecated %}<li><strong>{{ cdn.name }}</strong> {{ cdn.version }} - {{ cdn.fallback_note }}</li>{% endfor %}</ul>
+{% else %}<p>No deprecated local CDN entries are currently listed.</p>{% endif %}
+<h2>Reliability Policy</h2>
+<p>Old version folders must remain available. New releases should be added in a new version directory and validated before deployment.</p>
