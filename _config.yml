@@ -20,6 +20,10 @@ defaults:
 permalink: pretty
 markdown: kramdown
 exclude:
-  - README.md
   - Gemfile
   - Gemfile.lock
+  - CONTRIBUTING.md
+  - CHANGELOG.md
+  - node_modules
+  - vendor
+  - scripts

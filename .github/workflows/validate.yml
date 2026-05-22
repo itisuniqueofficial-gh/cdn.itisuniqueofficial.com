@@ -1,0 +1,38 @@
+name: Validate local CDN
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Ruby
+        uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.3"
+          bundler-cache: true
+
+      - name: Validate CDN data and local paths
+        run: ruby scripts/validate-local-cdn.rb
+
+      - name: Build Jekyll site
+        run: bundle exec jekyll build
+        env:
+          JEKYLL_ENV: production
+
+      - name: Check generated pages for third-party scripts/styles
+        run: |
+          matches=$(find _site -name '*.html' -print0 | xargs -0 perl -ne 'print "$ARGV:$.:$_" if /<(script|link)[^>]+https?:\/\/(?!cdn\.itisuniqueofficial\.com)/')
+          if [ -n "$matches" ]; then
+            echo "$matches"
+            echo "Found external script or stylesheet references in generated HTML."
+            exit 1
+          fi

@@ -1,0 +1,37 @@
+name: CDN library request
+description: Request a new local CDN library or version.
+title: "CDN: "
+labels: [cdn-request]
+body:
+  - type: input
+    id: library
+    attributes:
+      label: Library name
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Official source URL
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - css-frameworks
+        - javascript-libraries
+        - icon-libraries
+        - animation
+        - charts
+        - utilities
+        - syntax-highlighting
+        - ui-components
+        - security
